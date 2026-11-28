@@ -1,5 +1,9 @@
 # 🤖 AI-Powered Customer Churn Prediction & Analytics Dashboard
+## 🚀 Live Demo
 
+Check out the live dashboard here:
+
+[AI Customer Churn Analysis Dashboard](https://ai-customer-churn-analysis.streamlit.app/)
 ## 📌 Project Overview
 
 The AI-Powered Customer Churn Prediction & Analytics Dashboard is a Machine Learning-based project developed to analyze customer behavior, identify churn patterns, and predict customers who are likely to leave a service.
